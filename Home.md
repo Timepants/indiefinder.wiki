@@ -7,6 +7,7 @@ Resources used: Sourcetree,Gitkraken,Github,Git.
 
 Contacts:
 Ronnie "Wyatt" D. Killman-Onyxninja117@gmail.com.
+
 Micheal Petete-
 Josh Dowd-
 Zeke -
